@@ -25,11 +25,13 @@
         <h2 class="titulo2">CREAR CUENTA</h2>
 
         <!-- Subir foto -->
-        <div class="upload">
-          <div class="circle"></div>
-          <input type="file" id="file" style="display:none;">
-          <button type="button" onclick="document.getElementById('file').click()">Subir foto</button>
-        </div>
+      <div class="upload">
+  <div class="circle"></div>
+  
+  <input type="file" id="file" style="display:none;">
+  <button type="button" onclick="document.getElementById('file').click()">Subir foto</button>
+</div>
+
 
         <!-- Formulario -->
         <form>
@@ -45,6 +47,12 @@
           <label>
             <input type="password" placeholder="Contraseña" required>
           </label>
+            <input type="Nation" placeholder="Nacionalidad" required>
+          </label>
+          <label>
+          <input type="BornOnState" placeholder="Pais de Nacimiento" required>
+          </label>
+
           <label>
             Fecha de nacimiento
             <input type="date" required>
@@ -65,9 +73,7 @@
           </div>
 
 
-          <label class="full">
-            <input type="text" placeholder="País de nacimiento" required>
-          </label>
+          
 
           <!-- Botón enviar -->
           <div class="btn">
