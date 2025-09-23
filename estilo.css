@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    color: white;
+    color: #0300A0;
     background: #000;
 }
 
@@ -14,7 +14,7 @@ body {
 /* === Panel izquierdo === */
 .left {
     flex: 3;
-    background: #E52C6D;
+    background: #F2EA93;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -25,21 +25,21 @@ body {
     font-family: 'Fugaz One', cursive;
     font-size: 2.1rem;
     margin: 0;
-    color: rgb(252, 253, 192);
+    color: #0300A0;
 }
 
 .titulo2 {
     font-family: 'Fugaz One', cursive;
     font-size: 1.6rem;
     margin: 0;
-    color: #AAE52C;
+    color: #0300A0;
 }
 
 .subtitulo {
     font-family: 'Fugaz One', cursive;
     font-size: 3.5rem;
     margin: 5px 0 0 0;
-    color: #AAE52C;
+    color: #0300A0;
 }
 
 .left span {
@@ -54,8 +54,8 @@ body {
     justify-content: center;
     align-items: center;
     padding: 20px;
-    background: radial-gradient(circle at top left, #E52C6D, transparent 70%),
-        linear-gradient(155deg, #741686, #0300A0, #0300A0);
+    background: radial-gradient(circle at top left, #F2EA93, transparent 60%),
+        linear-gradient(155deg, #F2EA93, #AADFAD, #AADFAD);
     background-blend-mode: overlay;
 }
 
@@ -63,7 +63,7 @@ body {
 .form-box {
     width: 70%;
     max-width: 500px;
-    background: rgba(0, 0, 0, 0.3);
+    background: rgba(125, 218, 49, 0.082);
     padding: 20px;
     border-radius: 15px;
 }
@@ -78,9 +78,9 @@ body {
 /* Subir foto */
 .upload {
     display: flex;
-    flex-direction: column;
     align-items: center;
     margin-bottom: 20px;
+    color:#0300A0; 
 }
 
 .circle {
@@ -92,12 +92,18 @@ body {
 }
 
 .upload button {
-    background: #fff;
+    background: #F2EA93;
     border: none;
     padding: 6px 12px;
     border-radius: 20px;
     cursor: pointer;
     font-weight: bold;
+    color:#0300A0; 
+
+}
+
+.upload :hover {
+    background: #0300a03d;
 }
 
 /* Inputs */
@@ -115,21 +121,23 @@ form label {
 form input[type="text"],
 form input[type="email"],
 form input[type="password"],
+form input[type="Nation"],
+form input[type="BornOnState"],
 form input[type="date"] {
     padding: 10px;
-    border: 2px solid #AAE52C;
+    border: 2px solid #0300A0;
     border-radius: 20px;
-    background: rgba(255, 255, 255, 0.1);
-    color: white;
+    background: rgba(228, 233, 224, 0.363);
+    color: #0300A0;
     transition: 0.3s;
 }
 
 form input::placeholder {
-    color: #ccc;
+    color: #0300A0;
 }
 
 form input:focus {
-    border-color: #fff;
+    border-color: #0300A0;
     outline: none;
 }
 
@@ -143,7 +151,7 @@ form input:focus {
     display: flex;
     align-items: center;
     gap: 15px;
-    color: white;
+    color: 0300A0;
 }
 
 /* Botón enviar */
@@ -156,7 +164,7 @@ form input:focus {
 .btn-text {
     font-family: 'Fugaz One', cursive;
     font-size: 0.9rem;
-    color: #482ce5;
+    color: #0300A0;
     font-weight: bold;
     background: #AAE52C;
     border: none;
@@ -170,7 +178,7 @@ form input:focus {
 }
 
 .btn-text:hover {
-    background: #8bcf2c;
+    background: #0300a03d;
 }
 
 /* === Responsividad === */
@@ -206,7 +214,7 @@ form input:focus {
     align-items: center;
     gap: 5px;
     cursor: pointer;
-    color: white;
+    color: #0300A0;
 }
 
 .radio-custom {
@@ -214,7 +222,7 @@ form input:focus {
     padding-left: 30px;
     cursor: pointer;
     user-select: none;
-    color: white;
+    color: #0300A0;
     font-weight: bold;
     display: flex;
     align-items: center;
@@ -234,14 +242,14 @@ form input:focus {
     transform: translateY(-50%);
     height: 20px;
     width: 20px;
-    border: 2px solid #AAE52C;
+    border: 2px solid #0300A0;
     border-radius: 50%;
     background-color: transparent;
     transition: 0.2s;
 }
 
 .radio-custom input:checked~.check {
-    background-color: #AAE52C;
+    background-color: #0300A0;
 }
 
 .radio-custom span.check {
